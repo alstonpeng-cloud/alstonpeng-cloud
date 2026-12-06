@@ -15,6 +15,9 @@
   <img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
   <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript">
   <img src="https://img.shields.io/badge/pandas-161b22?style=flat-square&logo=pandas&logoColor=E70488" alt="pandas">
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask">
   <img src="https://img.shields.io/badge/ECharts-161b22?style=flat-square&logo=apacheecharts&logoColor=E43961" alt="ECharts">
   <img src="https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=7FB9D9" alt="SQLite">
@@ -34,7 +37,8 @@
 ## 👋 关于我
 
 数据科学 / 数据分析方向，Monash University 计算机科学（数据科学方向）本科在读。
-📫 [alston.peng@hotmail.com](mailto:alston.peng@hotmail.com) ｜ 📍 深圳 / 上海 / 杭州 ｜ [完整作品集 PDF](docs/portfolio-2026-12.pdf)
+
+📫 [alston.peng@hotmail.com](mailto:alston.peng@hotmail.com) ｜ 📍 深圳 / 上海 / 杭州 ｜ 📄 [完整作品集 PDF](docs/portfolio-2026-12.pdf)
 
 > 这是我的开源项目总入口。项目按「业务问题 → 数据链路 → 可复现结论」组织，每个仓库都有可运行代码、README 和测试/验收记录。凡涉及业务数据的项目一律使用**合成数据或公开数据集**；量化相关系统**全程零真实下单**，不展示任何虚构收益。
 
